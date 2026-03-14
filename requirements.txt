@@ -1,0 +1,6 @@
+pydantic
+fastapi
+uvicorn
+python-dotenv
+pymongo[srv]==3.11
+motor
